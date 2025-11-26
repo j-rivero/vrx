@@ -2,8 +2,7 @@ name: Release to ghcr.io
 
 on:
  push:
-  tags:
-    - 'v*'
+
 
 env:
   REGISTRY: ghcr.io
